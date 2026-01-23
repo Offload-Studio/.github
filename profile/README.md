@@ -1,5 +1,4 @@
 
-![OffLoad Banner.](https://imgur.com/undefined)
 
 **Offload Scripts**
 
@@ -15,7 +14,6 @@ Finally, we also offer a complete suite of website development services, featuri
 
 
 
-![Offload Ending.](https://imgur.com/a/1AVc84Y)
 
 **You can found us also**
 
